@@ -83,7 +83,7 @@ spec:
         - name: sourceDataArtifact
           value: $(params.sourceDataArtifact)
     - name: push-oot-kmods-to-azure
-      image: quay.io/konflux-ci/release-service-utils@sha256:df1d41f66cbb68c594942400dc9b1cec6aabfd7f2cbca368d173f5f2781dc35b
+      image: quay.io/redhat-user-workloads-stage/konflux-release-service-tenant/release-service-utils@sha256:7c089173145cc096350a0a2e7ba23f46cf86ad948c860cf1bd4d291005529ecf
       computeResources:
         limits:
           memory: 768Mi
